@@ -4,7 +4,7 @@
 [![Dev](https://img.shields.io/badge/docs-dev-blue.svg)](https://juliaastro.org/DustExtinction.jl/dev/)
 
 [![CI](https://github.com/JuliaAstro/DustExtinction.jl/actions/workflows/ci.yml/badge.svg)](https://github.com/JuliaAstro/DustExtinction.jl/actions/workflows/ci.yml)
-[![PkgEval](https://juliaci.github.io/NanosoldierReports/pkgeval_badges/D/DustExtinction.svg)](https://juliaci.github.io/NanosoldierReports/pkgeval_badges/report.html)
+[![PkgEval](https://perf.julialang.org/badges/pkgeval/DustExtinction.svg)](https://perf.julialang.org/?tab=eco-pkgeval&pkg=DustExtinction)
 [![codecov](https://codecov.io/gh/juliaastro/DustExtinction.jl/graph/badge.svg?token=lOk3jmHlDF)](https://codecov.io/gh/juliaastro/DustExtinction.jl)
 [![License](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
