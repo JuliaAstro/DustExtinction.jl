@@ -37,6 +37,11 @@ jobs:
           version: ${{ matrix.version }}
           arch: ${{ matrix.arch }}
       - uses: julia-actions/cache@v3
+      # Dust maps are large and their hosts often stall; bump the key if the DataDeps change
+      - uses: actions/cache@v6
+        with:
+          path: ~/.julia/datadeps
+          key: datadeps-${{ runner.os }}-v1
       - uses: julia-actions/julia-runtest@v1
         env:
           DATADEPS_ALWAYS_ACCEPT: true
