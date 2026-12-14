@@ -62,8 +62,9 @@ Here's how to make a new extinction law, called `MyLaw`
 * Unit support is provided automatically. Because every law is called through
   the `(::ExtinctionLaw)(wavelength::Real)` interface, `Unitful.jl` and
   `DynamicQuantities.jl` quantities are handled generically by the
-  `UnitfulExt`/`DynamicQuantitiesExt` package extensions once the respective
-  package is loaded — you do not need to add anything to your law.
+  `UnitfulExt`/`DynamicQuantitiesExt` package extensions once `Unitful.jl` and
+  `UnitfulAstro.jl`, or `DynamicQuantities.jl`, are loaded — you do not need to
+  add anything to your law.
 """
 abstract type ExtinctionLaw end
 

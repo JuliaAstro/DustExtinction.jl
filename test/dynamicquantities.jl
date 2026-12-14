@@ -39,4 +39,7 @@ import DynamicQuantities as DQ
         deredden!(law, [wave_q, wave_q], flux_mut; Av = 0.3)
         @test flux_mut ≈ [flux_q, flux_q]
     end
+
+    # `RealQuantity <: Real` previously made the extension's methods ambiguous with each law's `Real` method
+    @test isempty(Test.detect_ambiguities(DustExtinction; recursive = true))
 end
