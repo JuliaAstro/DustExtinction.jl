@@ -43,10 +43,10 @@ dplot() # hide
 
 ## Advanced Usage
 
-Our dust maps also have native support for `Unitful.jl`, `Measurements.jl`, and `SkyCoords.jl`.
+Our dust maps also have native support for `Unitful.jl`, `DynamicQuantities.jl`, `Measurements.jl`, and `SkyCoords.jl`. Unit support is loaded automatically as a package extension once `Unitful.jl` and `UnitfulAstro.jl`, or `DynamicQuantities.jl`, are loaded.
 
 ```jldoctest
-julia> using Measurements, Unitful
+julia> using Measurements, Unitful, UnitfulAstro
 
 julia> using SkyCoords: GalCoords
 
