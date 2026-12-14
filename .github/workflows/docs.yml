@@ -18,6 +18,11 @@ jobs:
         with:
           version: '1'
       - uses: julia-actions/cache@v3
+      # Dust maps are large and their hosts often stall; bump the key if the DataDeps change
+      - uses: actions/cache@v6
+        with:
+          path: ~/.julia/datadeps
+          key: datadeps-${{ runner.os }}-v1
       - uses: julia-actions/julia-docdeploy@v1
         env:
           GKSwstype: nul
