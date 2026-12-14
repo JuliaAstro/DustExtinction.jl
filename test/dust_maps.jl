@@ -60,6 +60,12 @@ using DataDeps
         @test eltype(output) <: Gain
         @test ustrip.(output) ≈ refebv rtol = 0.02
     end
+
+    @testset "DynamicQuantities" begin
+        output = dustmap.(ref_l .* DQ.u"rad", ref_b .* DQ.u"rad")
+        @test eltype(output) <: AbstractFloat  # plain magnitudes
+        @test output ≈ refebv rtol = 0.02
+    end
     mapdir = datadep"sfd98_map"
     @test sprint(Base.show, dustmap) == "SFD98Map($mapdir)"
     @test_throws ErrorException SFD98Map(randstring(10))
@@ -105,6 +111,12 @@ end
         output = dustmap.(ref_l_u, ref_b_u)
         @test eltype(output) <: Gain
         @test ustrip.(output) ≈ refebv rtol = 1e-5
+    end
+
+    @testset "DynamicQuantities" begin
+        output = dustmap.(ref_l .* DQ.u"rad", ref_b .* DQ.u"rad")
+        @test eltype(output) <: AbstractFloat  # plain magnitudes
+        @test output ≈ refebv rtol = 1e-5
     end
 
     mapdir = datadep"csfd_map"

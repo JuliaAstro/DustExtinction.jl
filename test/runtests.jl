@@ -1,6 +1,7 @@
 using DustExtinction
 using DustExtinction: bounds, checkbounds, lawinstance
 using Test, Measurements, SkyCoords, Unitful, UnitfulAstro, Random
+import DynamicQuantities as DQ
 
 # A law whose constructor only accepts `Rv` positionally (no keyword constructor),
 # used to check that `lawinstance` only forwards kwargs as keywords.

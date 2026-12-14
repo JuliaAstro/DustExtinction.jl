@@ -1,5 +1,3 @@
-import DynamicQuantities as DQ
-
 # NOTE: `DynamicQuantities` and `Unitful` both export `@u_str`/`ustrip`, and both
 # are loaded into this test module, so we fully qualify the DynamicQuantities
 # versions (e.g. `DQ.u"angstrom"`) to avoid the name collision.
