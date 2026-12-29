@@ -92,9 +92,9 @@ And now we can use a SkyCoords type as input:
 ```jldoctest sfd98map
 julia> using SkyCoords
 
-julia> s = GalCoords(1, 2);
+julia> s = GalCoords(1, 0.5);
 
-julia> m(s) == m(1, 2)
+julia> m(s) == m(1, 0.5)
 true
 ```
 
